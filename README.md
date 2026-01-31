@@ -211,7 +211,7 @@ Writing filtered passwords to: firefox_filtered.csv
 
 ## Security Notes
 
-- ⚠️ **CSV files contain plaintext passwords** - Handle with care
+- **CSV files contain plaintext passwords** - Handle with care
 - Delete CSV exports after use
 - Don't commit CSV files to version control
 - The script runs locally and doesn't send data anywhere
