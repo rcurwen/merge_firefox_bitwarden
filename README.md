@@ -1,10 +1,10 @@
 # Firefox & Bitwarden Password Merger
 
-A Python script to intelligently merge Firefox and Bitwarden password exports, removing duplicates and identifying discrepancies.
+A Python script to "intelligently" merge Firefox and Bitwarden password exports, removing duplicates and identifying discrepancies.
 
 ## Overview
 
-This tool helps you clean up Firefox password exports by removing entries that already exist in Bitwarden. It uses smart fuzzy matching to catch similar entries, reports password mismatches, and provides an interactive mode for reviewing borderline cases.
+This tool helps you clean up Firefox password exports by removing entries that already exist in Bitwarden. It uses fuzzy matching to catch similar entries, reports password mismatches, and provides an interactive mode for reviewing borderline cases.
 
 ## Features
 
